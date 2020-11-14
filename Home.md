@@ -4,10 +4,10 @@
 Update 1.0 <br>
 -Clicky game first codes! <br>
 -Button got working <br>
--counter working
+-counter working <br>
 
 Update 1.1 <br>
--Acheivements
--Shop improved
+-Acheivements <br>
+-Shop improved <br>
 
 
