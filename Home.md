@@ -6,4 +6,8 @@ Update 1.0 <br>
 -Button got working <br>
 -counter working
 
+Update 1.1 <br>
+-Acheivements
+-Shop improved
+
 
