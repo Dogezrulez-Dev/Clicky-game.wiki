@@ -10,4 +10,11 @@ Update 1.1 <br>
 -Acheivements <br>
 -Shop improved <br>
 
+Update 1.2 <br>
+-2 more achievements <br>
+-New font <br>
+-Spacing <br>
+-Shop cost builds up <br>
+
+
 
