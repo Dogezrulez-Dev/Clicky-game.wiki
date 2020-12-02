@@ -16,5 +16,10 @@ Update 1.2 <br>
 -Spacing <br>
 -Shop cost builds up <br>
 
+Update 1.3 <br>
+-More achievements
+-Button upgrade
+-shop upgrade
+
 
 
